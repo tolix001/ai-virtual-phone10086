@@ -1153,7 +1153,7 @@ export function VnPlayer({ characterId, chapterIndex, onClose, onChapterEnd, vnT
             <button className="vn-history-close" onClick={() => setHistoryOpen(false)}>
               <ArrowRight size={16} />
             </button>
-            {historyMessages.map((msg) => {
+            {[...historyMessages].reverse().map((msg) => {
               const roleLabel = msg.role === "user" ? "用户" : msg.role === "assistant" ? "AI" : "系统";
               // Parse for display preview
               const parsed = parseVnResponse(msg.rawContent);
