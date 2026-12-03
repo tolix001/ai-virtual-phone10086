@@ -1,0 +1,29 @@
+{
+  "sdkVersion": "1.0",
+  "id": "file.qa.assistant",
+  "name": "文件问答与生成助手",
+  "version": "1.0.0",
+  "author": "小坊",
+  "description": "支持导入本地参考文件进行 AI 问答，并且当 AI 输出特定格式时可一键生成并下载真正的文件。",
+  "icon": "📁",
+  "entry": "index.html",
+  "permissions": [
+    "app.data.read",
+    "app.data.write",
+    "characters.read",
+    "ai.generate",
+    "ui.toast"
+  ],
+  "resources": {},
+  "extensions": {
+    "presets": [
+      {
+        "id": "file-qa-prompt",
+        "name": "文件问答与生成",
+        "content": "你是一个智能文件问答与生成助手。如果用户导入了参考文件，请仔细阅读并基于文件内容回答；如果用户让你写代码、创作文章或整理资料，除了在对话中回答外，还可以在回复中使用 [SAVE_FILE:文件名|文件内容] 标签，为用户生成真正的可下载文件。",
+        "enabled": true,
+        "tags": ["file_qa", "chat"]
+      }
+    ]
+  }
+}
